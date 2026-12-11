@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment — never commit real credentials
+.env
+*.local.env
+
+# Claude Code — local settings contain credentials and machine-specific paths
+.claude/settings.local.json
+
+# IDE
+.vscode/
+.idea/

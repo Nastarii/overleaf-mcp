@@ -1,0 +1,16 @@
+{
+  "mcp_servers": [
+    {
+      "name": "overleaf",
+      "command": "uv",
+      "args": ["run", "python", "-m", "overleaf_mcp"],
+      "env": {
+        "OVERLEAF_URL": "${OVERLEAF_URL}",
+        "OVERLEAF_EMAIL": "${OVERLEAF_EMAIL}",
+        "OVERLEAF_PASSWORD": "${OVERLEAF_PASSWORD}",
+        "OVERLEAF_CONTAINER": "${OVERLEAF_CONTAINER}",
+        "OVERLEAF_MONGO_CONTAINER": "${OVERLEAF_MONGO_CONTAINER}"
+      }
+    }
+  ]
+}
